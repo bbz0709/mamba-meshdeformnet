@@ -1,0 +1,70 @@
+# Ignore everything by default.
+*
+
+# Allow directory traversal for explicit file allowlist.
+!*/
+
+# Minimal repository files.
+!.gitignore
+!README.md
+!requirements.md
+
+# Core implementation and server synchronization scripts.
+!implement_chapter2_mainline.py
+!sync_fitted_target_tools.py
+!sync_chapter2_encoder_pretraining_patch.py
+!sync_chapter2_baseline_tools.py
+!sync_chapter2_seg_aux_tools.py
+
+# Formal 128^3 experiment launch scripts.
+!start_chapter2_128_cnn_baseline_5fold_40ep.py
+!start_chapter2_128_random_no_segaux_5fold_40ep.py
+!start_chapter2_128_pretrained_no_segaux_5fold_40ep.py
+!start_chapter2_formal_128_segaux_mild_5fold_40ep.py
+
+# Formal 128^3 evaluation and aggregation scripts.
+!start_chapter2_128_cnn_baseline_eval.py
+!start_chapter2_128_random_no_segaux_eval.py
+!start_chapter2_128_no_segaux_eval.py
+!start_chapter2_128_eval.py
+!run_chapter2_surface_metrics.py
+!aggregate_chapter2_128_all_surface_metrics_128grid.py
+
+# Optional utility for syncing local Markdown docs to the server.
+!sync_markdown_docs_to_server.py
+
+# Always ignore caches, local environments, data, weights, meshes, reports, and rendered artifacts.
+__pycache__/**
+*.py[cod]
+.pytest_cache/**
+.mypy_cache/**
+.ruff_cache/**
+.env
+.env.*
+venv/**
+.venv/**
+env/**
+skills/**
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.vtp
+*.vtu
+*.vtk
+*.ply
+*.stl
+*.obj
+*.docx
+*.pptx
+*.xlsx
+*.zip
+*.tar
+*.gz
+*.png
+*.jpg
+*.jpeg
